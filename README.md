@@ -2,8 +2,8 @@
 
 > **Stop guessing what your CSS classes do — hover and see everything instantly.**
 
-[![CI](https://github.com/PrakashSewani/Class-Spy/actions/workflows/ci.yml/badge.svg)](https://github.com/PrakashSewani/Class-Spy/actions/workflows/ci.yml)
-[![Build VSIX](https://github.com/PrakashSewani/Class-Spy/actions/workflows/build-vsix.yml/badge.svg)](https://github.com/PrakashSewani/Class-Spy/actions/workflows/build-vsix.yml)
+[![CI](https://github.com/ClassSpy/extension/actions/workflows/ci.yml/badge.svg)](https://github.com/ClassSpy/extension/actions/workflows/ci.yml)
+[![Build VSIX](https://github.com/ClassSpy/extension/actions/workflows/build-vsix.yml/badge.svg)](https://github.com/ClassSpy/extension/actions/workflows/build-vsix.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-red)](https://github.com/sponsors/PrakashSewani)
 
@@ -77,7 +77,7 @@ Search for **"Class Spy"** in the Extensions panel (`Ctrl+Shift+X` / `Cmd+Shift+
 
 ### From VSIX
 
-Download the latest `.vsix` from the [Releases](https://github.com/PrakashSewani/Class-Spy/releases) page, then run:
+Download the latest `.vsix` from the [Releases](https://github.com/ClassSpy/extension/releases) page, then run:
 
 ```bash
 code --install-extension class-spy-1.0.0.vsix
